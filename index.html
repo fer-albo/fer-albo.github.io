@@ -24,7 +24,7 @@
 <body>
   <header class="header">
     <nav class="nav">
-      <a class="logo" href="#about"></a>
+      <!-- <a class="logo" href="#about"></a> -->
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
@@ -37,10 +37,10 @@
   <main>
     <section id="about" class="hero">
       <div class="hero-text">
-        <p class="eyebrow">WELCOME!</p>
+        <!-- <p class="eyebrow">WELCOME!</p> -->
         <h1>Fernanda Albo</h1>
         <p class="hero-bio">
-          Hi! I am María Fernanda Albo Alarcón (Fer!). I am currently an MS student in Engineering and Public Policy at Carnegie Mellon University. I am interested in studying sociotechnical systems to understand how algorithmic rules and group structures shape learning, collective behavior, and decision-making. My goal is to translate this research into scalable, real-world platforms that empower communities and preserve human agency.
+          Hi! I am María Fernanda Albo Alarcón (Fer!)<br> I am currently an MS student in Engineering and Public Policy at Carnegie Mellon University. I am interested in studying sociotechnical systems to understand how algorithmic rules and group structures shape learning, collective behavior, and decision-making. My goal is to translate this research into scalable, real-world platforms that empower communities and preserve human agency.
         </p>
         <p class="hero-contact">
           You can contact me at <strong>malboala [at] andrew [dot] cmu [dot] edu</strong>
@@ -71,7 +71,7 @@
 
             <div class="card-extra">
               <p class="extra-desc">
-                We were able to scale our operations by building our own platform to handle the logistics, from recruiting and training tutors to monitoring sessions. I co-led the design and development of the platform and data infrastructure behind it. Beyond operations, our platform serves as a testbed for experimental interventions and has generated a dataset of over 400,000 hours of tutoring audio, enabling us to study learning dynamics at scale. Some of the most relevant research resulting from this work is highlighted in the Research section.
+                We were able to scale our operations by building our own platform to handle the logistics, from recruiting and training tutors to monitoring sessions. I co-led the design and development of the platform and data infrastructure behind it. Beyond operations, our platform serves as a testbed for experimental interventions and has generated a dataset of over 400,000 hours of tutoring audio, enabling us to study learning dynamics at scale. Some of the most relevant research resulting from this work is highlighted in the <a href="#research" class="pub-link">Research section</a>.
               </p>
 
               <h4 class="research-section-title">JANN in the Media</h4>
@@ -80,7 +80,7 @@
                   <a href="https://aristeguinoticias.com/2203/mexico/asi-puedes-solicitar-un-tutor-de-matematicas-para-primaria-secundaria-y-1o-de-prepa-gratis/" target="_blank" class="pub-link">Aristegui Noticias - News Article</a>
                 </li>
                 <li>
-                  <a href="https://dcs.uas.edu.mx/noticias/12980/problemas-con-las-matematicas-consejeros-estudiantes-de-la-preparatoria-emiliano-zapata-promueven-asesorias-gratuitas-y-en-linea" target="_blank" class="pub-link">Universidad Autónoma de Sinaloa: News Article</a>
+                  <a href="https://dcs.uas.edu.mx/noticias/12980/problemas-con-las-matematicas-consejeros-estudiantes-de-la-preparatoria-emiliano-zapata-promueven-asesorias-gratuitas-y-en-linea" target="_blank" class="pub-link">Universidad Autónoma de Sinaloa - News Article</a>
                 </li>
                 <li>
                   <a href="https://educacion.nexos.com.mx/una-propuesta-para-atenuar-el-impacto-de-la-pandemia-en-aprendizajes/" target="_blank" class="pub-link">Nexos - News Article</a>
@@ -101,8 +101,8 @@
               Co-Founder. Spun out from JANN’s empirical research to build scalable infrastructure helping universities launch, manage, and evaluate peer tutoring programs.
             </p>
             <div class="card-actions">
-              <a href="https://vimeo.com/1007735696?fl=pl&fe=sh" target="_blank" class="editorial-link">Watch MIT delta v Pitch</a>
               <a href="https://intendere.app" target="_blank" class="editorial-link">Visit INTENDERE</a>
+              <a href="https://vimeo.com/1007735696?fl=pl&fe=sh" target="_blank" class="editorial-link">Watch MIT delta v Pitch</a>
               <button class="btn-toggle" type="button">See more +</button>
             </div>
 
@@ -136,7 +136,9 @@
         </article> -->
 
         <article class="showcase-item" data-expanded="false">
-          <div class="showcase-media" style="background-image: url('images/enlace.jpeg');"></div>
+          <div class="showcase-media" style="background-image: url('images/enlace.jpeg');">
+            <span class="media-caption">Los Arcos, Hidalgo, México</span>
+          </div>
           <div class="showcase-card">
             <!-- <span class="category-tag">Community Leadership</span> -->
             <h3>Enlace Rural A.C.</h3>
@@ -198,7 +200,7 @@
             <span class="pub-authors">(Course Project · AI-Enabled Network Science, CMU)</span>
             <button class="btn-abstract" type="button" aria-expanded="false">[Abstract +]</button>
             <p class="pub-abstract" hidden>
-              This study applies Social Network Analysis and multi-level modeling to examine how peer network dynamics shape individual math gains across 336 small-group tutoring cohorts (1,762 students and 9,653 sessions) in JANN’s 2023 cohort. Representing each tutoring group as a weighted co-attendance network to map peer interaction, I find that students who enter with lower baseline scores relative to their peers experience larger learning gains, geographic diversity across states is associated with higher achievement, and prior tutoring cycle participation yields cumulative benefits—while exposure to peers’ baseline knowledge and overall group density show no significant independent effect.
+              This study applies Social Network Analysis and multi-level modeling to examine how peer network dynamics shape individual math gains across 336 small-group tutoring cohorts (1,762 students and 9,653 sessions) in JANN’s 2023 cohort. Representing each tutoring group as a weighted co-attendance network to map peer interaction, I find that students who enter with lower baseline scores relative to their peers experience larger learning gains, geographic diversity across states is associated with higher achievement, and prior tutoring cycle participation yields cumulative benefits, while exposure to peers’ baseline knowledge and overall group density show no significant independent effect.
             </p>
           </li>
         </ul>

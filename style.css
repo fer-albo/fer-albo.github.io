@@ -378,6 +378,21 @@ h1 {
   display: none;
 }
 
+.showcase-media {
+  position: relative;
+  overflow: visible;
+}
+
+.media-caption {
+  position: absolute;
+  bottom: -24px;
+  left: 2px;
+  color: #666666;
+  font-size: 0.78rem;
+  font-style: italic;
+  letter-spacing: 0.01em;
+}
+
 .pub-title {
   font-family: Georgia, serif;
   color: #222222;
