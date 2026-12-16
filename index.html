@@ -1,19 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Fernanda Albo</title>
-  <meta name="description" content="Fernanda Albo">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffdf91'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica Neue, Arial, sans-serif' font-weight='700' font-size='36' fill='%23222222'%3EF%3C/text%3E%3C/svg%3E">
+  <meta name="description" content="María Fernanda Albo Alarcón — Sociotechnical Systems, Social Algorithms & Computational Social Science">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+  <!-- Header amarillo original -->
   <header class="header">
     <nav class="nav">
-      <a class="logo" href="#home">María Fernanda Albo Alarcón</a>
+      <a class="logo" href="#about"></a>
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
@@ -23,55 +24,205 @@
   </header>
 
   <main>
-    <section id="home" class="hero">
+    <!-- Hero + About unificados (compacto y sin huecos) -->
+    <section id="about" class="hero">
       <div class="hero-text">
         <p class="eyebrow">WELCOME!</p>
         <h1>Fernanda Albo</h1>
-        <p class="intro">
-          You can contact me at malboala@andrew.cmu.edu
+        <p class="hero-bio">
+          Hi! I am María Fernanda Albo Alarcón (Fer!). I am currently an MS student in Engineering and Public Policy at Carnegie Mellon University. I study sociotechnical systems to understand how algorithmic rules, group structures, and conversational interfaces shape learning, collective behavior, and decision-making. My goal is to translate this research into scalable, real-world platforms that empower communities and preserve human agency.
+        </p>
+        <p class="hero-contact">
+          You can contact me at <strong>malboala [at] andrew [dot] cmu [dot] edu</strong>
         </p>
       </div>
       <div class="hero-image">
-        <!-- Your photo will go here -->
+        <img src="images/fer.jpg" alt="Fernanda Albo">
+       
       </div>
     </section>
 
-    <section id="about" class="section">
-      <h2>About</h2>
-      <p>
-        Hi! I am María Fernanda Albo Alarcón (Fer!). I am currently an MS in Engineering and Public Policy at Carnegie Mellon University. I am interested in how social structures, group dynamics, and algorithmic systems shape learning, collective behavior, and decision-making. My goal is to translate this research into scalable, real-world interventions for social impact.
-      </p>
-    </section>
-
+    <!-- Projects & Research -->
     <section id="projects" class="section">
-      <h2>Projects</h2>
-      <div class="projects-grid">
-        <article class="project">
-          <h3>JANN</h3>
-          <p>www.jann.mx</p>
+      <h2>Projects & Research</h2>
+
+      <div class="showcase-list">
+
+        <!-- 1. JANN -->
+        <article class="showcase-item" data-expanded="false">
+          <div class="showcase-media" style="background-image: url('images/jann.png');"></div>
+          <div class="showcase-card">
+            <span class="category-tag"></span>
+            <h3>Jóvenes Ayudando a Niñas y Niños A.C. (JANN)</h3>
+            <p class="card-lead">
+              Co-Founder & Operations Manager. Jóvenes Ayudando a Niñas y Niños is a free online math tutoring nonprofit that aims to reduce learning gaps in Mexico's students. Since 2021, our program has impacted more than 25,000 students with the help of more than 9,000 university students who volunteer as tutors.
+            </p>
+            <div class="card-actions">
+              <a href="https://www.jann.mx" target="_blank" class="editorial-link">Visit jann.mx</a>
+              <button class="btn-toggle" type="button">See more +</button>
+            </div>
+
+            <div class="card-extra">
+              <p class="extra-desc">
+                We were able to scale our operations by building our own platform to handle the logistics, from recruiting and training tutors to monitoring sessions. I helped design and build the platform and data infrastructure behind it, which has enabled us to conduct research on the dynamics behind tutoring.
+              </p>
+
+              <div class="extra-links">
+                <!-- Descomenta y pega tus URLs reales cuando las tengas:
+                <a href="URL_MEDIA_JANN" target="_blank" class="editorial-link">Media & Press</a>
+                <a href="URL_RESEARCH_JANN" target="_blank" class="editorial-link">JANN Research Projects</a>
+                -->
+              </div>
+
+              <h4 class="research-section-title">Research</h4>
+
+              <h5 class="pub-group-title">Publications</h5>
+              <ul class="pub-list">
+                <li>
+                  <span class="pub-title">Expanding Access to Tutoring: A Scalable Platform for Personalized Learning and Data-Driven Research</span>
+                  <span class="pub-authors">(with Salomé Aguilar Llanes, Bernardo García Bulle Bueno, and Sebastián Guevara) · <em>AIED 2025</em></span>
+                  <a href="https://link.springer.com/chapter/10.1007/978-3-031-98465-5_46" target="_blank" class="pub-link">[Paper]</a>
+                </li>
+                <li>
+                  <span class="pub-title">TutorUp: What If Your Students Were Simulated? Training Tutors to Address Engagement Challenges in Online Learning</span>
+                  <span class="pub-authors">(with Sitong Pan, Robin Schmucker, Bernardo García Bulle Bueno, Hangxiao Zhu, Adam Teo, and Meng Xia) · <em>CHI 2025</em></span>
+                  <a href="https://doi.org/10.1145/3706598.3713589" target="_blank" class="pub-link">[Paper]</a>
+                </li>
+              </ul>
+
+              <h5 class="pub-group-title">Working Papers</h5>
+              <ul class="pub-list">
+                <li>
+                  <span class="pub-title">Recording Classroom Dynamics: How Social and Emotional Learning Affects Educational Outcomes</span>
+                  <span class="pub-authors">(with Salomé Aguilar Llanes and Bernardo García Bulle Bueno)</span>
+                  <a href="https://drive.google.com/file/d/13Phtow-SRieZDb2BOwrGinVB1GXQx4cC/view?usp=sharing" target="_blank" class="pub-link">[Draft]</a>
+                </li>
+                <li>
+                  <span class="pub-title">Good Vibes in Class: A Tool to Detect Which Emotions Lead to More Learning</span>
+                  <span class="pub-authors">(with Salomé Aguilar Llanes, Bernardo García Bulle Bueno, and Tobin South)</span>
+                  <!-- <a href="#" target="_blank" class="pub-link">[Draft]</a> -->
+                </li>
+              </ul>
+              <h5 class="pub-group-title">Academic Projects</h5>
+              <ul class="pub-list">
+                <li>
+                  <span class="pub-title">Peer Networks in Online Math Tutoring</span>
+                  <span class="pub-authors">(Course Project · AI-Enabled Network Science, CMU)</span>
+                  <button class="btn-abstract" type="button" aria-expanded="false">[Abstract +]</button>
+                  <p class="pub-abstract" hidden>
+                    This study applies Social Network Analysis and multi-level modeling to examine how peer network dynamics shape individual math gains across 336 small-group tutoring cohorts (1,762 students and 9,653 sessions) in JANN’s 2023 cohort. Representing each tutoring group as a weighted co-attendance network to map peer interaction, I find that students who enter with lower baseline scores relative to their peers experience larger learning gains, geographic diversity across states is associated with higher achievement, and prior tutoring cycle participation yields cumulative benefits—while exposure to peers’ baseline knowledge and overall group density show no significant independent effect.
+                  </p>
+                </li>
+              </ul>
+              <h4 class="research-section-title">JANN in the Media</h4>
+              <ul class="pub-list">
+                <li>
+                  <a href="https://aristeguinoticias.com/2203/mexico/asi-puedes-solicitar-un-tutor-de-matematicas-para-primaria-secundaria-y-1o-de-prepa-gratis/" target="_blank" class="pub-link">Aristegui Noticias</a>
+                </li>
+              </ul>
+            </div>
+          </div>
         </article>
 
-        <article class="project">
-          <h3>Intendere</h3>
-          <p>Technology for tutoring and mentoring organizations.</p>
+        <!-- 2. INTENDERE -->
+        <article class="showcase-item reverse" data-expanded="false">
+          <div class="showcase-media" style="background-image: url('images/intendere.png');"></div>
+          <div class="showcase-card">
+            <!-- <span class="category-tag">EdTech Venture · MIT delta v ’24</span> -->
+            <h3>Intendere</h3>
+            <p class="card-lead">
+              Co-Founder. Spun out from JANN’s empirical research to build scalable infrastructure helping universities launch, manage, and evaluate peer tutoring programs.
+            </p>
+            <div class="card-actions">
+              <a href="https://vimeo.com/1007735696?fl=pl&fe=sh" target="_blank" class="editorial-link">Watch MIT delta v Pitch</a>
+              <a href="https://intendere.app" target="_blank" class="editorial-link">Visit INTENDERE</a>
+              <button class="btn-toggle" type="button">See more +</button>
+            </div>
+
+            <div class="card-extra">
+              <p class="extra-desc">
+                Developed through the <strong>MIT delta v</strong> accelerator, translating empirical insights on tutor-student matching, session structure, and retention into modular workflows—empowering universities and local organizations, who know their communities’ needs best, to run high-impact programs without heavy administrative overhead.
+              </p>
+            </div>
+          </div>
         </article>
 
-        <article class="project">
-          <h3>Enlace Rural</h3>
-          <p>-</p>
+        <!-- 3. CMU PLUS LAB -->
+        <!-- <article class="showcase-item" data-expanded="false">
+          <div class="showcase-media" style="background-image: url('images/cmu-plus.jpg');"></div>
+          <div class="showcase-card">
+            <span class="category-tag">Human-AI Interaction · Carnegie Mellon University</span>
+            <h3>CMU PLUS Lab</h3>
+            <p class="card-lead">
+              Graduate Research Assistant analyzing human-AI and tutor-student session transcripts on Carnegie Mellon’s PLUS platform—studying conversational tutor moves and how formal and informal roles emerge during collaborative problem-solving.
+            </p>
+            <div class="card-actions">
+              <button class="btn-toggle" type="button">See more +</button>
+            </div>
+
+            <div class="card-extra">
+              <p class="extra-desc">
+                Working at Carnegie Mellon University to understand how conversational dynamics, feedback strategies, and AI support tools shape pedagogical effectiveness and learner agency across hybrid tutoring sessions.
+              </p>
+            </div>
+          </div>
+        </article> -->
+
+        <!-- 4. ENLACE RURAL -->
+        <article class="showcase-item" data-expanded="false">
+          <div class="showcase-media" style="background-image: url('images/enlace.jpeg');"></div>
+          <div class="showcase-card">
+            <span class="category-tag">Community Leadership</span>
+            <h3>Enlace Rural A.C.</h3>
+            <p class="card-subtitle">Field Exploration, Weekend Workshops & Volunteer Coordinator</p>
+            <p class="card-lead">
+              Part of the field exploration team identifying a new rural community to partner with in Mexico, where I led weekend math and Spanish workshops for children alongside community activities with local women—and later served as Volunteer Coordinator.
+            </p>
+            <div class="card-actions">
+              <button class="btn-toggle" type="button">See more +</button>
+            </div>
+
+            <div class="card-extra">
+              <p class="extra-desc">
+                After two years leading weekend educational workshops and women’s community sessions in Los Arcos, I stepped into the newly created role of Volunteer Coordinator for 31 volunteers—breaking down project silos to organize joint community initiatives and foster a holistic, human-centered support network.
+              </p>
+            </div>
+          </div>
         </article>
+
       </div>
     </section>
 
+    <!-- CV -->
     <section id="cv" class="section">
       <h2>Curriculum Vitae</h2>
-      <a href="assets/cv.pdf" target="_blank">View my CV ↗</a>
+      <a href="assets/CV.pdf" target="_blank">View my CV</a>
     </section>
   </main>
 
   <footer>
     <p>© 2026 Fernanda Albo</p>
   </footer>
+
+  <script>
+    document.querySelectorAll('.btn-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.showcase-item');
+        const isOpen = item.getAttribute('data-expanded') === 'true';
+        item.setAttribute('data-expanded', String(!isOpen));
+        btn.textContent = isOpen ? 'See more +' : 'See less −';
+      });
+    });
+    document.querySelectorAll('.btn-abstract').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const abstract = btn.nextElementSibling;
+        const isOpen = !abstract.hidden;
+        abstract.hidden = isOpen;
+        btn.setAttribute('aria-expanded', String(!isOpen));
+        btn.textContent = isOpen ? '[Abstract +]' : '[Abstract −]';
+      });
+    });
+  </script>
 
 </body>
 </html>

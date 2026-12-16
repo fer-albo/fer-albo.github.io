@@ -1,4 +1,3 @@
-
 /* General */
 * {
   margin: 0;
@@ -17,7 +16,7 @@ body {
   line-height: 1.7;
 }
 
-/* Header */
+/* Header amarillo original */
 .header {
   background: #ffdf91;
   width: 100%;
@@ -62,14 +61,13 @@ main {
   margin: 0 auto;
 }
 
-/* Hero */
+/* Hero + About unificados */
 .hero {
-  min-height: 420px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 60px;
-  padding: 90px 0;
+  gap: 50px;
+  padding: 52px 0 48px 0;
 }
 
 .hero-text {
@@ -80,34 +78,50 @@ main {
   color: #a47b35;
   font-size: 12px;
   letter-spacing: 3px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 h1 {
   font-family: Georgia, serif;
-  font-size: 58px;
+  font-size: 52px;
   font-weight: 400;
-  line-height: 1.15;
+  line-height: 1.12;
   color: #222222;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
 }
 
-.intro {
-  font-size: 19px;
-  color: #666666;
-  max-width: 480px;
+.hero-bio {
+  font-size: 15.5px;
+  color: #555555;
+  line-height: 1.7;
+  max-width: 600px;
+  margin-bottom: 16px;
+}
+
+.hero-contact {
+  font-size: 14.5px;
+  color: #777777;
 }
 
 .hero-image {
-  width: 240px;
-  height: 290px;
+  width: 230px;
+  height: 280px;
   background: #f5f1e9;
   border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Sections */
 .section {
-  padding: 55px 0;
+  padding: 48px 0;
   border-top: 1px solid #eeeeee;
 }
 
@@ -115,7 +129,7 @@ h1 {
   font-family: Georgia, serif;
   font-size: 32px;
   font-weight: 400;
-  margin-bottom: 25px;
+  margin-bottom: 28px;
   color: #222222;
 }
 
@@ -124,28 +138,276 @@ h1 {
   max-width: 750px;
 }
 
-/* Projects */
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 35px;
+/* Overlapping Showcase Cards (Paleta Cálida Editorial) */
+.showcase-list {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
 }
 
-.project {
-  padding: 25px;
-  background: #faf9f6;
+.showcase-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 300px;
+}
+
+.showcase-item.reverse {
+  flex-direction: row-reverse;
+}
+
+.showcase-media {
+  width: 54%;
+  height: 300px;
+  background-color: #f5f1e9;
+  background-size: cover;
+  background-position: center;
   border-radius: 4px;
+  border: 1px solid #ece6d8;
+  transition: transform 0.25s ease, width 0.25s ease;
+  flex-shrink: 0;
 }
 
-.project h3 {
+.showcase-item:hover .showcase-media {
+  transform: scale(1.01);
+}
+
+.showcase-card {
+  width: 54%;
+  background: #ffffff;
+  border: 1px solid #ece7dc;
+  padding: 32px 36px;
+  border-radius: 4px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+  margin-left: -8%;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.showcase-item.reverse .showcase-card {
+  margin-left: 0;
+  margin-right: -8%;
+}
+
+.showcase-item:hover .showcase-card {
+  border-color: #d6bc87;
+  transform: translateY(-3px);
+}
+
+/* Cuando se abre ("See more +"): la foto pasa arriba y la tarjeta ocupa todo el ancho */
+.showcase-item[data-expanded="true"],
+.showcase-item.reverse[data-expanded="true"] {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.showcase-item[data-expanded="true"] .showcase-media {
+  width: 100%;
+  height: 250px;
+  transform: none;
+}
+
+.showcase-item[data-expanded="true"] .showcase-card,
+.showcase-item.reverse[data-expanded="true"] .showcase-card {
+  width: 94%;
+  margin: -42px auto 0 auto;
+  border-color: #a47b35;
+  transform: none;
+}
+
+/* Tipografía y botones dentro de las tarjetas */
+.category-tag {
+  display: inline-block;
+  color: #a47b35;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.showcase-card h3 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: #222222;
+  margin-bottom: 10px;
+}
+
+.card-lead {
+  font-size: 15px;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 18px;
+}
+
+.editorial-link {
+  color: #9a702c;
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 1px solid #9a702c;
+  padding-bottom: 2px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.editorial-link:hover {
+  color: #222222;
+  border-color: #222222;
+}
+
+.btn-toggle {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #faf9f6;
+  border: 1px solid #e2d7be;
+  color: #5a4319;
+  padding: 6px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-toggle:hover {
+  background: #ffdf91;
+  border-color: #e0be6f;
+  color: #222222;
+}
+
+/* Contenido desplegable */
+.card-extra {
+  display: none;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid #eeeeee;
+}
+
+.showcase-item[data-expanded="true"] .card-extra {
+  display: block;
+}
+
+.extra-desc {
+  font-size: 14.5px;
+  color: #555555;
+  margin-bottom: 18px;
+}
+
+.extra-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+/* Encabezado "Research" grande y subrayado */
+.research-section-title {
+  display: inline-block;
   font-family: Georgia, serif;
   font-size: 22px;
   font-weight: 400;
-  margin-bottom: 12px;
+  color: #222222;
+  border-bottom: 2px solid #e0be6f;
+  padding-bottom: 3px;
+  margin-top: 8px;
+  margin-bottom: 16px;
 }
 
-.project p {
+.pub-group-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #a47b35;
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+
+.pub-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.pub-list li {
+  background: transparent;
+  border-left: none;
+  border-bottom: 1px solid #f2efe9;
+  padding: 12px 0;
+  border-radius: 0;
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.pub-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.btn-abstract {
+  display: inline-block;
+  margin-left: 6px;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #9a702c;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #9a702c;
+  cursor: pointer;
+}
+
+.btn-abstract:hover {
+  color: #222222;
+  border-color: #222222;
+}
+
+.pub-abstract {
   font-size: 14px;
+  color: #555555;
+  line-height: 1.65;
+  margin-top: 10px;
+}
+
+.pub-abstract[hidden] {
+  display: none;
+}
+
+.pub-title {
+  font-family: Georgia, serif;
+  color: #222222;
+  font-weight: 400;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.pub-authors {
+  font-size: 13.5px;
+  color: #666666;
+}
+
+.pub-link {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #9a702c;
+  text-decoration: none;
+  border-bottom: 1px solid #9a702c;
+}
+
+.pub-link:visited {
+  color: #9a702c;
+}
+
+.pub-link:hover {
+  color: #222222;
+  border-color: #222222;
 }
 
 /* CV */
@@ -169,7 +431,7 @@ footer {
 }
 
 /* Mobile */
-@media (max-width: 650px) {
+@media (max-width: 750px) {
   .nav {
     flex-direction: column;
     gap: 15px;
@@ -182,20 +444,33 @@ footer {
   .hero {
     flex-direction: column;
     align-items: flex-start;
-    gap: 30px;
-    padding: 65px 0;
+    gap: 28px;
+    padding: 45px 0;
   }
 
   h1 {
-    font-size: 43px;
+    font-size: 42px;
   }
 
   .hero-image {
     width: 100%;
-    height: 300px;
+    height: 290px;
   }
 
-  .projects-grid {
-    grid-template-columns: 1fr;
+  .showcase-item,
+  .showcase-item.reverse {
+    flex-direction: column;
+  }
+
+  .showcase-media {
+    width: 100%;
+    min-height: 220px;
+  }
+
+  .showcase-card,
+  .showcase-item.reverse .showcase-card {
+    width: 94%;
+    margin: -35px auto 0 auto;
+    padding: 24px;
   }
 }
